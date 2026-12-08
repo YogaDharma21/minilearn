@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo "Local LMS Management Script"
+echo "Local MiniLearn Management Script"
 echo "============================"
 echo ""
 echo "Usage: ./scripts/local.sh <command>"

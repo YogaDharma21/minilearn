@@ -1,4 +1,4 @@
-# LMS (Learning Management System)
+# MiniLearn
 
 A full-stack Learning Management System where teachers pay to subscribe, create courses, and manage student access.
 

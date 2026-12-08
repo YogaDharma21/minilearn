@@ -1,4 +1,4 @@
-# LMS Backend
+# MiniLearn Backend
 
 A robust backend API for a Learning Management System built with Node.js, Express, and MongoDB.
 
@@ -35,7 +35,7 @@ A robust backend API for a Learning Management System built with Node.js, Expres
 
 ```bash
 # Navigate to backend directory
-cd lms-backend
+cd minilearn-backend
 
 # Install dependencies
 npm install
@@ -47,7 +47,7 @@ Create a `.env` file in the root directory based on `.env.example`:
 
 ```env
 # Database connection string
-DATABASE_URL=mongodb://localhost:27017/LMS-Database
+DATABASE_URL=mongodb://localhost:27017/MiniLearn-Database
 
 # Midtrans payment gateway
 MIDTRANS_URL=https://app.sandbox.midtrans.com/snap/v1/transactions
@@ -130,7 +130,7 @@ The server will start on port 3000 by default.
 ## Project Structure
 
 ```
-lms-backend/
+minilearn-backend/
 ├── src/
 │   ├── routes/          # API route handlers
 │   │   ├── authRoutes.js

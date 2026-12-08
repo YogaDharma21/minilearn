@@ -1,6 +1,6 @@
 # Docker Configuration
 
-This folder contains Docker configurations for running the LMS application.
+This folder contains Docker configurations for running the MiniLearn application.
 
 ## Services
 

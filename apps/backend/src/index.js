@@ -37,5 +37,5 @@ app.use("/api", overviewRoutes);
 app.use("/api", categoryRoutes);
 
 app.listen(port, () => {
-    console.log(`LMS Backend listening on port ${port}`);
+    console.log(`MiniLearn Backend listening on port ${port}`);
 });

@@ -3,7 +3,7 @@ version: '3.8'
 services:
   mongodb:
     image: mongo:7
-    container_name: lms-mongodb
+    container_name: minilearn-mongodb
     ports:
       - "27017:27017"
     volumes:
@@ -16,13 +16,13 @@ services:
     build:
       context: ./apps/backend
       dockerfile: Dockerfile
-    container_name: lms-backend
+    container_name: minilearn-backend
     ports:
       - "3000:3000"
     environment:
       - NODE_ENV=development
       - PORT=3000
-      - MONGODB_URI=mongodb://root:rootpassword@mongodb:27017/lms?authSource=admin
+      - MONGODB_URI=mongodb://root:rootpassword@mongodb:27017/minilearn?authSource=admin
       - JWT_SECRET=${JWT_SECRET:-your-secret-key}
       - MIDTRANS_SERVER_KEY=${MIDTRANS_SERVER_KEY}
       - MIDTRANS_CLIENT_KEY=${MIDTRANS_CLIENT_KEY}
@@ -37,7 +37,7 @@ services:
     build:
       context: ./apps/web
       dockerfile: Dockerfile
-    container_name: lms-web
+    container_name: minilearn-web
     ports:
       - "5173:5173"
     environment:

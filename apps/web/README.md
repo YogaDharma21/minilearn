@@ -1,4 +1,4 @@
-# LMS Website
+# MiniLearn Website
 
 A modern Learning Management System frontend built with React, TypeScript, and Tailwind CSS.
 
@@ -31,13 +31,13 @@ A modern Learning Management System frontend built with React, TypeScript, and T
 ## Prerequisites
 
 - Node.js (v18+)
-- Running LMS Backend API
+- Running MiniLearn Backend API
 
 ## Installation
 
 ```bash
 # Navigate to website directory
-cd lms-website
+cd minilearn-website
 
 # Install dependencies
 npm install
@@ -98,7 +98,7 @@ The application will start on port 5173 by default.
 ## Project Structure
 
 ```
-lms-website/
+minilearn-website/
 ├── src/
 │   ├── components/       # Reusable UI components
 │   ├── pages/           # Page components
@@ -175,4 +175,4 @@ MIT License
 
 ## Related Projects
 
-- [LMS Backend](https://github.com/YogaDharma21/lms-backend) - The backend API for this application
+- [MiniLearn Backend](https://github.com/YogaDharma21/minilearn/tree/main/apps/backend) - The backend API for this application

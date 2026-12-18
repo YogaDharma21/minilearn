@@ -1,4 +1,4 @@
-# Gemini Context for LMS Project
+# Gemini Context for MiniLearn Project
 
 ## Project Overview
 

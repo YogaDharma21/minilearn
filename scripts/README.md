@@ -1,13 +1,13 @@
-# LMS Scripts
+# MiniLearn Scripts
 
-This folder contains utility scripts for running the LMS project locally or with Docker.
+This folder contains utility scripts for running the MiniLearn project locally or with Docker.
 
 ## Scripts
 
 ### Docker Scripts
 
 #### `docker.sh`
-Manages Docker containers for the LMS application.
+Manages Docker containers for the MiniLearn application.
 
 ```bash
 # Start all services

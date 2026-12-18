@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo "Docker LMS Management Script"
+echo "Docker MiniLearn Management Script"
 echo "=============================="
 echo ""
 echo "Usage: ./scripts/docker.sh <command>"

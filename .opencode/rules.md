@@ -1,4 +1,4 @@
-# Opencode Rules for LMS Project
+# Opencode Rules for MiniLearn Project
 
 ## Project Overview
 

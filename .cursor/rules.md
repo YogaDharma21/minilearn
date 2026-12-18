@@ -1,4 +1,4 @@
-# Cursor Rules for LMS Project
+# Cursor Rules for MiniLearn Project
 
 ## Project Overview
 

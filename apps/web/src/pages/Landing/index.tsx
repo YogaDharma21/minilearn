@@ -231,7 +231,7 @@ export default function Landing() {
 
             <footer className="px-[100px] py-[30px] border-t border-[#262A56] text-center">
                 <p className="text-sm text-[#6B6C7F]">
-                    &copy; {new Date().getFullYear()} LMS Platform. All rights reserved.
+                    &copy; {new Date().getFullYear()} MiniLearn. All rights reserved.
                 </p>
             </footer>
         </div>
